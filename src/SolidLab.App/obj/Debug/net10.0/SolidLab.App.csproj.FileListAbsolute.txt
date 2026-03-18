@@ -1,0 +1,15 @@
+/workspaces/laboratorio_code_spaces/src/SolidLab.App/bin/Debug/net10.0/SolidLab.App
+/workspaces/laboratorio_code_spaces/src/SolidLab.App/bin/Debug/net10.0/SolidLab.App.deps.json
+/workspaces/laboratorio_code_spaces/src/SolidLab.App/bin/Debug/net10.0/SolidLab.App.runtimeconfig.json
+/workspaces/laboratorio_code_spaces/src/SolidLab.App/bin/Debug/net10.0/SolidLab.App.dll
+/workspaces/laboratorio_code_spaces/src/SolidLab.App/bin/Debug/net10.0/SolidLab.App.pdb
+/workspaces/laboratorio_code_spaces/src/SolidLab.App/obj/Debug/net10.0/SolidLab.App.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/laboratorio_code_spaces/src/SolidLab.App/obj/Debug/net10.0/SolidLab.App.AssemblyInfoInputs.cache
+/workspaces/laboratorio_code_spaces/src/SolidLab.App/obj/Debug/net10.0/SolidLab.App.AssemblyInfo.cs
+/workspaces/laboratorio_code_spaces/src/SolidLab.App/obj/Debug/net10.0/SolidLab.App.csproj.CoreCompileInputs.cache
+/workspaces/laboratorio_code_spaces/src/SolidLab.App/obj/Debug/net10.0/SolidLab.App.sourcelink.json
+/workspaces/laboratorio_code_spaces/src/SolidLab.App/obj/Debug/net10.0/SolidLab.App.dll
+/workspaces/laboratorio_code_spaces/src/SolidLab.App/obj/Debug/net10.0/refint/SolidLab.App.dll
+/workspaces/laboratorio_code_spaces/src/SolidLab.App/obj/Debug/net10.0/SolidLab.App.pdb
+/workspaces/laboratorio_code_spaces/src/SolidLab.App/obj/Debug/net10.0/SolidLab.App.genruntimeconfig.cache
+/workspaces/laboratorio_code_spaces/src/SolidLab.App/obj/Debug/net10.0/ref/SolidLab.App.dll
